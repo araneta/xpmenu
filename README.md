@@ -23,7 +23,7 @@ Or install the `xpmenu.plasmoid` file: Add Widgets → **Get New** →
 
 Preview without installing: `plasmoidviewer -a ./package`
 
-Uninstall: `kpackagetool6 -t Plasma/Applet -r org.petr.xpmenu`
+Uninstall: `kpackagetool6 -t Plasma/Applet -r org.aldo.xpmenu`
 
 ## Using it
 

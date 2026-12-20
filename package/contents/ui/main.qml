@@ -91,7 +91,7 @@ PlasmoidItem {
         appletInterface: xpmenu
 
         Component.onCompleted: {
-            rootModel.favoritesModel.initForClient("org.petr.xpmenu.favorites.instance-" + Plasmoid.id)
+            rootModel.favoritesModel.initForClient("org.aldo.xpmenu.favorites.instance-" + Plasmoid.id)
             if (!Plasmoid.configuration.favoritesInitialized) {
                 if (rootModel.favoritesModel.count < 1) {
                     rootModel.favoritesModel.portOldFavorites(Plasmoid.configuration.defaultFavorites)
