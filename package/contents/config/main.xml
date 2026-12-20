@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+
+  <group name="General">
+    <!-- Look -->
+    <entry name="accentColor" type="Color">
+      <default>#5cb82e</default>
+    </entry>
+    <entry name="baseColor" type="Color">
+      <default>#151815</default>
+    </entry>
+    <entry name="buttonText" type="String">
+      <default>start</default>
+    </entry>
+    <entry name="buttonIcon" type="String">
+      <default>start-here-kde</default>
+    </entry>
+    <entry name="squareLeftEdge" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="logoImage" type="String">
+      <default></default>
+    </entry>
+
+    <!-- Behaviour -->
+    <entry name="showFrequent" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="frequentCount" type="Int">
+      <default>6</default>
+    </entry>
+    <entry name="hoverDelay" type="Int">
+      <default>250</default>
+    </entry>
+
+    <!-- Favorites (first run only; afterwards they are stored by KActivities) -->
+    <entry name="defaultFavorites" type="StringList">
+      <default>preferred://browser,applications:org.kde.dolphin.desktop,applications:org.kde.konsole.desktop,applications:org.kde.kate.desktop,applications:org.kde.discover.desktop,applications:systemsettings.desktop</default>
+    </entry>
+    <entry name="favoritesInitialized" type="Bool">
+      <default>false</default>
+    </entry>
+  </group>
+</kcfg>

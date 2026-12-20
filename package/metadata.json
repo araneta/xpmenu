@@ -1,0 +1,22 @@
+{
+    "KPlugin": {
+        "Id": "org.petr.xpmenu",
+        "Name": "XP Start Menu",
+        "Description": "A Windows XP / StyleXP inspired start menu with a cascading All Programs menu",
+        "Icon": "start-here-kde",
+        "Category": "Application Launchers",
+        "Authors": [
+            {
+                "Name": "Petr"
+            }
+        ],
+        "License": "GPL-2.0+",
+        "Version": "1.0",
+        "Website": ""
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-Provides": [
+        "org.kde.plasma.launchermenu"
+    ]
+}
